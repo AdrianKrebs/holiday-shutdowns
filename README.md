@@ -36,4 +36,6 @@ Please only read public pages. Don't test or scan anyone's services.
 | `link` | Link to the notice or report |
 | `screenshot` | File name in the `screenshots` folder. Leave empty if there is none |
 
-Before you open a pull request, you can check the file with `python3 check.py`.
+## Who maintains this
+
+[Adrian Krebs](https://www.adriankrebs.ch), co-founder of [Kadoa](https://www.kadoa.com), where we turn websites into structured data.
