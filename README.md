@@ -4,7 +4,7 @@
 
 # Holiday shutdowns
 
-A list of organisations that switched off or restricted online services over the 2026 holidays as a security precaution.
+Collection of websites and online services that are offline or restricted over the 2026 holidays.
 
 Initial collection built with [Kadoa](https://www.kadoa.com), the web data layer for finance.
 
