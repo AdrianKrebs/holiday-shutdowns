@@ -7,7 +7,7 @@ FILE = "2026.csv"
 COLUMNS = ["organisation", "country", "category", "affected", "status", "from", "until", "reason", "mentions_ai", "source", "link"]
 ALLOWED = {
     "category": ["Company", "Education", "Finance", "Government", "Health", "Local government", "Nonprofit", "Research"],
-    "status": ["Offline", "Restricted"],
+    "status": ["Offline", "Partly offline", "Restricted"],
     "mentions_ai": ["yes", "no"],
     "source": ["notice", "news"],
 }

@@ -3,6 +3,7 @@
 A list of organisations that switched off or restricted online services over the 2026 holidays as a security precaution.
 
 - **The list:** [2026.csv](2026.csv)
+- **Screenshots:** [screenshots](screenshots) has a picture of the notices, in case they disappear after the holidays. Files are named after the organisation.
 - **Searchable table:** [adriankrebs.ch/blog/holiday-shutdowns](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
 
 ## Add an organisation
@@ -14,7 +15,7 @@ Or [edit 2026.csv](https://github.com/AdrianKrebs/holiday-shutdowns/edit/main/20
 ## What belongs on the list
 
 - Services that were offline or restricted between Christmas and New Year.
-- The organisation did it on purpose, as a security precaution. Outages caused by an attack or by normal maintenance don't count.
+- The organisation did it on purpose, as a security precaution. Outages caused by an attack or by normal maintenance don't count. Neither do permanent changes or fixes for a specific problem.
 - There is a public notice or a news report to link to.
 
 Please only read public pages. Don't test or scan anyone's services.
@@ -27,7 +28,7 @@ Please only read public pages. Don't test or scan anyone's services.
 | `country` | Country name in English |
 | `category` | Company, Education, Finance, Government, Health, Local government, Nonprofit or Research |
 | `affected` | What was switched off, in a few words |
-| `status` | `Offline` if at least some services were switched off, `Restricted` if they stayed up for some people, for example through a VPN |
+| `status` | `Offline` if the whole website or all online services were switched off, `Partly offline` if only some were, `Restricted` if everything stayed up for some people, for example through a VPN |
 | `from`, `until` | Dates like `2026-12-24`. Leave empty if not known |
 | `reason` | Short quote from the notice, translated into English if needed |
 | `mentions_ai` | `yes` if the reason given mentions AI, otherwise `no` |
