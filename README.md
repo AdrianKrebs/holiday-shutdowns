@@ -2,6 +2,8 @@
 
 A list of organisations that switched off or restricted online services over the 2026 holidays as a security precaution.
 
+Initial collection built with [Kadoa](https://www.kadoa.com), the web data layer for finance.
+
 - **The list:** [2026.csv](2026.csv)
 - **Screenshots:** [screenshots](screenshots) has a picture of the notices, in case they disappear after the holidays. Files are named after the organisation.
 - **Searchable table:** [adriankrebs.ch/blog/holiday-shutdowns](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
@@ -35,7 +37,3 @@ Please only read public pages. Don't test or scan anyone's services.
 | `source` | `notice` for the organisation's own page, `news` for a news report |
 | `link` | Link to the notice or report |
 | `screenshot` | File name in the `screenshots` folder. Leave empty if there is none |
-
-## Who maintains this
-
-[Adrian Krebs](https://www.adriankrebs.ch), co-founder of [Kadoa](https://www.kadoa.com), where we turn websites into structured data.
