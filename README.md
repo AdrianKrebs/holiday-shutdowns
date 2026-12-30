@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://www.adriankrebs.ch/blog/holiday-shutdowns/"><img src="sign.svg" width="260" alt="Shop door sign: Sorry, we're closed. Website hours: Monday to Friday, 9 to 5."></a>
+</p>
+
 # Holiday shutdowns
 
 A list of organisations that switched off or restricted online services over the 2026 holidays as a security precaution.
