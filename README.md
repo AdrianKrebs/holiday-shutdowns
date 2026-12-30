@@ -34,5 +34,6 @@ Please only read public pages. Don't test or scan anyone's services.
 | `mentions_ai` | `yes` if the reason given mentions AI, otherwise `no` |
 | `source` | `notice` for the organisation's own page, `news` for a news report |
 | `link` | Link to the notice or report |
+| `screenshot` | File name in the `screenshots` folder. Leave empty if there is none |
 
 Before you open a pull request, you can check the file with `python3 check.py`.

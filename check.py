@@ -2,16 +2,17 @@
 import csv
 import sys
 from datetime import date
+from pathlib import Path
 
 FILE = "2026.csv"
-COLUMNS = ["organisation", "country", "category", "affected", "status", "from", "until", "reason", "mentions_ai", "source", "link"]
+COLUMNS = ["organisation", "country", "category", "affected", "status", "from", "until", "reason", "mentions_ai", "source", "link", "screenshot"]
 ALLOWED = {
     "category": ["Company", "Education", "Finance", "Government", "Health", "Local government", "Nonprofit", "Research"],
     "status": ["Offline", "Partly offline", "Restricted"],
     "mentions_ai": ["yes", "no"],
     "source": ["notice", "news"],
 }
-MAY_BE_EMPTY = ["from", "until"]
+MAY_BE_EMPTY = ["from", "until", "screenshot"]
 
 
 def day(text):
@@ -35,6 +36,8 @@ def problems(row):
             yield f"{column} must be one of: {', '.join(values)}"
     if not row["link"].startswith("https://"):
         yield "link must start with https://"
+    if row["screenshot"] and not Path("screenshots", row["screenshot"]).is_file():
+        yield "screenshot is not a file in the screenshots folder"
     start, end = day(row["from"]), day(row["until"])
     if row["from"] and not start:
         yield "from must be a date like 2026-12-24, or empty"
