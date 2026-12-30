@@ -17,7 +17,8 @@ Or [edit 2026.csv](https://github.com/AdrianKrebs/holiday-shutdowns/edit/main/20
 ## What belongs on the list
 
 - Services that were offline or restricted between Christmas and New Year.
-- The organisation did it on purpose, as a security precaution. Outages caused by an attack or by normal maintenance don't count. Neither do permanent changes or fixes for a specific problem.
+- The organisation did it on purpose, as a precaution or for the holidays. Normal maintenance doesn't count. Neither do permanent changes or fixes for a specific problem.
+- Services that are down over the holidays because of a cyberattack are listed with the status `Incident recovery`. They are counted separately.
 - There is a public notice or a news report to link to.
 
 Please only read public pages. Don't test or scan anyone's services.
@@ -30,7 +31,7 @@ Please only read public pages. Don't test or scan anyone's services.
 | `country` | Country name in English |
 | `category` | Company, Education, Finance, Government, Health, Local government, Nonprofit or Research |
 | `affected` | What was switched off, in a few words |
-| `status` | `Offline` if the whole website or all online services were switched off, `Partly offline` if only some were, `Restricted` if everything stayed up for some people, for example through a VPN |
+| `status` | `Offline` if the whole website or all online services were switched off, `Partly offline` if only some were, `Restricted` if everything stayed up for some people, for example through a VPN. `Incident recovery` if services are down because of a cyberattack |
 | `from`, `until` | Dates like `2026-12-24`. Leave empty if not known |
 | `reason` | Short quote from the notice, translated into English if needed |
 | `mentions_ai` | `yes` if the reason given mentions AI, otherwise `no` |
