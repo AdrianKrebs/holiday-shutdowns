@@ -21,7 +21,7 @@ Or [edit 2026.csv](https://github.com/AdrianKrebs/holiday-shutdowns/edit/main/20
 ## What belongs on the list
 
 - Services that were offline or restricted between Christmas and New Year.
-- The organisation did it on purpose, as a precaution or for the holidays. Normal maintenance doesn't count. Neither do permanent changes or fixes for a specific problem.
+- The organisation did it on purpose, as a precaution or for the holidays. Permanent changes or fixes for a specific problem don't count.
 - Services that are down over the holidays because of a cyberattack are listed with the status `Incident recovery`.
 - There is a public notice or a news report to link to.
 
